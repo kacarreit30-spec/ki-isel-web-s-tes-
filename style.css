@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0f2027;  /* Güzel degrade */
+  color: #fff;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 2rem;
+}
+
+header {
+  background: linear-gradient(to right, #2c5364, #203a43, #0f2027);
+  padding: 4rem 0;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 3rem;
+}
+
+.highlight {
+  color: #00fff7;
+}
+
+.about {
+  background: #1a1a1a;
+  padding: 3rem 0;
+}
+
+.about h2 {
+  color: #00fff7;
+  margin-bottom: 1rem;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem 0;
+  background: #0d0d0d;
+  font-size: 0.9rem;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+h1, h2 {
+  color: #333;
+}
+
+.highlight {
+  color: #007bff;
+}
+
+.profile-photo {
+  width: 150px;
+  border-radius: 50%;
+  margin-top: 20px;
+}
+
+.skills-icons img {
+  width: 80px;
+  margin: 0 10px;
+}
+
+.social-links {
+  margin-top: 20px;
+}
+
+.social-icon {
+  font-size: 30px;
+  margin-right: 15px;
+  color: #333;
+  text-decoration: none;
+}
+
+.social-icon:hover {
+  color: #007bff;
+}
+
+footer {
+  text-align: center;
+  margin-top: 50px;
+  padding: 20px 0;
+  background-color: #f4f4f4;
+}
+
+.contact a {
+  color: #007bff;
+}
